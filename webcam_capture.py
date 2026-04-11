@@ -1,6 +1,5 @@
 import cv2
-# read the video from webcam
-
+# read thevideo from webcam
 cap=cv2.VideoCapture(0) # 0 is for default webcam,
 if not cap.isOpened():
     print("error : not  connected to webcam")
