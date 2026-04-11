@@ -7,6 +7,6 @@ else:
     while cap.isOpened():
         _,frame=cap.read()
         cv2.imshow("LIVE WEBCAM",frame)
-        if cv2.waitKey(10)==ord("p"):
+        if cv2.waitKey(10)==ord("p"): #when type 'p' exit()
             break
 cv2.destroyAllWindows()
