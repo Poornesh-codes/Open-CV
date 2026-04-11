@@ -1,7 +1,6 @@
 import cv2
 import numpy as np
 img = cv2.imread("image.jpg")
-
     # IF–ELSE to check if the image is loaded
 if img is None:
     print("no image")
