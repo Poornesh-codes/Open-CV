@@ -1,9 +1,10 @@
+# how to Run?
 # first pip install opencv-python
 1. Install dependency: pip install opencv-python
-2. Place the image in the project folder
+2. Place the image in the project folder -rename it image.jpg
 3. add ur video file in the folder rename it as sample.mp4
 import cv2 is the library OpenCV
-
+4. to run a program open terminal and run - "python filename.py"
 ### Error handling
 * if else - for img,file not found error
 * try-except block to handle unexpected crashes 
