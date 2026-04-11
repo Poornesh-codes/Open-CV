@@ -5,7 +5,7 @@ if not cap.isOpened():
     print("error : not  connected to webcam")
 else:
     while cap.isOpened():
-         _,frame=cap.read()
+        _,frame=cap.read()
         cv2.imshow("LIVE WEBCAM",frame)
         if cv2.waitKey(10)==ord("p"):
             break
