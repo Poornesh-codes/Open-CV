@@ -7,11 +7,11 @@ img = cv2.imread("image.jpg", cv2.IMREAD_COLOR)
     # Resize the image
     resize =cv2.resize(img,(600,600))
     # Bilateral filter parameters
-    sigma_colour=170
-    sigma_space= 150
+    sigmac=170  #this is  colour
+    sigmas= 150 #this is for space
     d = 9 #(pixel nieghborhood diameter)
 #bilateralfilter
-    filter= cv2.bilateralFilter(resize,d,sigma_color=sigma_colour, sigma_space=sigma_space)
+    filter= cv2.bilateralFilter(resize,d,sigma_color=sigmac,sigma_space=sigmas)
     #just to get output
     cv2.imshow("input",resize)
     cv2.imshow("output",filter)
